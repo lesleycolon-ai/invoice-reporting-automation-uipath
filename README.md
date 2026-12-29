@@ -31,14 +31,10 @@ The UiPath workflow:
 
 ## Testing Results
 
-* Achieved 98%+ extraction accuracy during project testing.
+* Checked the output against five sample invoices: all 16 extracted values (four fields on four invoices) matched.
 * Processed invoices in approximately 10 seconds per document.
 * Used a 0.70 confidence threshold to flag low-confidence extractions for review.
-* Confirmed that only qualifying invoices were written to the Google Sheets output report.
-
-## Project Documentation
-
-Project case study and sanitized screenshots will be added here.
+* Confirmed that the output report held only the four invoices due by the deadline. The fifth, due September 30, was left out.
 
 ## Future Improvements
 
@@ -47,22 +43,17 @@ Project case study and sanitized screenshots will be added here.
 * Add approval workflows for high-value invoices.
 * Expand support for multiple supplier folders and multi-language invoices.
 
+## Project Documentation
+
+- [View the case study (PDF)](docs/invoice-reporting-automation-case-study.pdf)
+- [Download the slides (PowerPoint)](docs/invoice-reporting-automation-case-study.pptx.pptx)
+
+## Note
+
+This is a TripleTen portfolio project built with hypothetical business data for demonstration and learning purposes.
+
 ## Author
 
 Lesley Colon  
 AI Automation Specialist  
 [LinkedIn](https://www.linkedin.com/in/lesleycolon)
-
-
-## Project Documentation
-
-[View the invoice automation case study](./docs/invoice-reporting-automation-case-study.pdf)
-
-
-
-\## Note
-
-
-
-This is a TripleTen portfolio project built with hypothetical business data for demonstration and learning purposes.
-
